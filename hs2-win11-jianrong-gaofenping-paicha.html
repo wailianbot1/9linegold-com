@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Windows 11 能玩甜蜜选择2吗？兼容性设置、高分屏缩放与路径排查笔记</title>
+<meta name="description" content="Windows 11 能玩甜蜜选择2吗？兼容性设置、高分屏缩放与路径排查笔记">
+<link rel="canonical" href="https://wailianbot1.github.io/9linegold-com/hs2-win11-jianrong-gaofenping-paicha.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/9linegold-com/">资料笔记</a></p>
+<h1>Windows 11 能玩甜蜜选择2吗？兼容性设置、高分屏缩放与路径排查笔记</h1>
+<p>不少玩家换了预装 Windows 11 的新电脑后，把以前能正常运行的《甜蜜选择2》（Honey Select 2 / HS2）拷过来，或者重新部署环境时，会碰到双击没反应、界面字体错位、窗口被裁切，或者进游戏后偶发闪退的情况。其实 Windows 11 本身是可以稳定运行《甜蜜选择2》的，绝大多数异常出在系统路径权限、运行库缺失、高 DPI 缩放以及安全软件误拦这四个环节。需要说明的是，本作仅支持 PC，无手机版；本文与 ILLUSION、ILLGAMES 无隶属关系。</p>
+<h2>一、安装路径与权限：Win11 上最容易踩的坑</h2>
+<p>Windows 11 对系统盘目录的写入权限控制比早期系统更严格，把游戏直接放在 C 盘默认程序目录或桌面，很容易导致配置文件写不进去、存档丢失或插件加载失败。</p>
+<ul><li><strong>避开中文路径与特殊符号</strong>：把游戏放在非系统盘的纯英文简短路径下，例如 D:\Games\HS2，不要出现空格过长、括号、全角符号或多层嵌套中文文件夹。</li><li><strong>避开受控目录</strong>：不要放在 Program Files、Program Files (x86) 或开启了 OneDrive 云同步的桌面和文档目录里，否则云同步持续占用文件句柄，进游戏读取角色卡时极易卡死或报错。</li><li><strong>核对目录读写权限</strong>：如果文件是从旧硬盘或压缩包直接迁移过来的，右键游戏主文件夹查看属性，确保「只读」没有被锁死，并且当前登录的 Windows 账号拥有完全控制权限。</li></ul>
+<p>更细致的 Windows 11 常见报错对照与系统设置项，可以直接参考 <a href="https://9linegold.com/hs2-win11.html?utm_source=github">Win11 运行甜蜜选择2 兼容性与报错排查指南</a>。</p>
+<h2>二、高分屏 DPI 缩放与全屏显示异常</h2>
+<p>新购的 Win11 笔记本和台式显示器普遍采用 2K/4K 面板，系统默认会开启 125% 或 150% 的显示缩放。老版本 Unity 程序在这种环境下，偶尔会出现鼠标点击位置和按钮错位、窗口只显示左上角一部分的问题。</p>
+<p>解决步骤很简单：</p>
+<ol><li>右键游戏主执行程序，打开「属性 → 兼容性」。</li><li>点击「更改高 DPI 设置」。</li><li>勾选底部的「替代高 DPI 缩放行为」，在下拉菜单里选择「应用程序」，确定保存后重新启动。</li><li>如果全屏切换黑屏，可以先勾选「禁用全屏优化」，或者在游戏启动器里改用无边框窗口模式运行。</li></ol>
+<h2>三、运行库、驱动与 Windows 安全中心排查</h2>
+<p>新装的 Windows 11 往往缺少游戏依赖的基础组件，或者显卡驱动还停留在系统自带的基础版本：</p>
+<ul><li><strong>补齐 Visual C++ 运行库与 DirectX 组件</strong>：安装最新的 Microsoft Visual C++ 2015–2022 Redistributable（x64 和 x86 两个版本都装），再检查 DirectX 常规运行组件是否完整，能消除大多数提示缺少 DLL 或刚弹黑框就退出的问题。</li><li><strong>更新显卡驱动并固定高性能显卡</strong>：去显卡芯片厂商站点更新到稳定的常规版驱动；双显卡笔记本要在 Win11 的「设置 → 系统 → 屏幕 → 显示卡」里把主程序锁定为高性能独立显卡。</li><li><strong>检查安全软件隔离记录</strong>：Windows Defender 或第三方安全软件有时会把扩展加载器或补丁文件静默隔离。如果原本能开、重启电脑后突然报错，先去「Windows 安全中心 → 病毒和威胁防护 → 保护历史记录」里确认有没有被误移走的文件，必要时把游戏目录加入排除项。</li></ul>
+<h2>四、结语与完整资料参考</h2>
+<p>整体来看，Windows 11 运行《甜蜜选择2》并不需要降级系统，只要把纯英文路径、高 DPI 替代、基础运行库和安全排除项一次配齐，稳定性与 Win10 基本一致。如果你想继续查看版本区别、硬件配置建议和电脑端完整中文说明，可以访问 <a href="https://illusiong.com/?utm_source=github">illusiong.com 甜蜜选择资料站</a>。</p>
+</body>
+</html>
