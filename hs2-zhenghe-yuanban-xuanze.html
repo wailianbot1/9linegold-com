@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>甜蜜选择2 整合版怎么选？原版与整合版区别、硬盘空间与解压排查笔记</title>
+<meta name="description" content="甜蜜选择2 整合版怎么选？原版与整合版区别、硬盘空间与解压排查笔记">
+<link rel="canonical" href="https://wailianbot1.github.io/9linegold-com/hs2-zhenghe-yuanban-xuanze.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/9linegold-com/">资料笔记</a></p>
+<h1>甜蜜选择2 整合版怎么选？原版与整合版区别、硬盘空间与解压排查笔记</h1>
+<p>搜索《甜蜜选择2》（Honey Select 2 / HS2）下载时，经常会同时看到「原版」「DX 版」「整合版」「整合包」「汉化整合」等说法。名字越多，越容易让人以为它们是并列的几个版本，结果下载前没核对清楚，装好后才发现版本不对、汉化失效，或者解压到一半提示空间不足。下面把原版与整合版的区别、挑选方法和硬盘与解压排查整理成一份笔记。需要说明的是，本作仅支持 PC，无手机版；本文与 ILLUSION、ILLGAMES 无隶属关系。</p>
+<h2>一、先分清：原版、DX 版和整合版不是一回事</h2><ul><li><strong>原版（本体）</strong>：指 Honey Select 2 Libido 首发时的基础版本，内容以游戏本体为主。</li><li><strong>DX 版</strong>：在本体基础上加入追加内容的完整版本，它是游戏本身的版本分类。</li><li><strong>整合版（整合包）</strong>：社区里有人把「游戏本体 + 补丁 + 汉化 + 插件 + 模组」打在一起的压缩包，英文资料里常叫 repack。它是一种打包形式，不是游戏的版本；包里的游戏可能是本体，也可能是 DX，具体由打包的人决定。</li></ul>
+<p>所以「DX」说的是游戏版本，「整合版」说的是打包形式，两者不能直接比较。判断一个整合版好不好，关键要看里面装的是哪个版本、带了哪些内容。</p>
+<h2>二、甜蜜选择2 整合版怎么选：按需求核对五项</h2><ol><li><strong>游戏版本</strong>：包里是本体还是 DX，说明文件有没有写清楚。</li><li><strong>汉化是否对应</strong>：汉化要和游戏版本号对应，更新游戏后汉化可能失效，部分界面会变回日文。</li><li><strong>有没有 Sideloader</strong>：多数整合包和补丁会带 Sideloader，之后安装模组要靠它。</li><li><strong>名字里的编号</strong>：整合版名字里常带 V30、R16 之类的编号，它可能指游戏版本、补丁版本，也可能只是打包次数，要看包内说明，不要只凭编号大小判断新旧。</li><li><strong>说明文件</strong>：先读包里的说明，再动手安装。</li></ol>
+<p>按需求来说：只想先试试能不能运行，选版本号写得清楚、有说明文件的包，先不装模组；需要中文，先确认汉化对应哪个游戏版本；打算装很多模组，确认已带 Sideloader 并留足硬盘空间；电脑配置一般，先看配置要求，不要指望换整合版解决配置不够的问题。更完整的对照可以参考 <a href="https://9linegold.com/hs2-zhenghe.html?utm_source=github">甜蜜选择2 整合版与原版区别说明</a>。</p>
+<h2>三、硬盘空间：下载前和解压时都要留余量</h2>
+<p>整合版通常比原版大很多，因为里面附带了补丁、汉化和模组。准备硬盘时要注意：</p><ul><li><strong>压缩包本身占一份空间</strong>：下载下来的压缩包会一直占着磁盘，直到手动删除。</li><li><strong>解压后还要再占一份</strong>：解压过程中压缩包和解压出来的文件会同时存在，所以可用空间至少要大于「压缩包 + 解压后大小」，最好再多留几 GB 给系统临时文件。</li><li><strong>模组越多越占空间</strong>：之后继续添加模组、保存角色卡和截图，<code>UserData</code> 目录还会持续增长。</li><li><strong>优先放固态硬盘</strong>：放在固态硬盘上，解压和游戏启动、读取都会更快。</li></ul>
+<p>如果解压到一半提示磁盘空间不足，先清理目标盘的临时文件或把压缩包移到空间更大的分区，再重新解压，不要在残缺的目录上继续安装。</p>
+<h2>四、解压与安装后的排查顺序</h2><ul><li><strong>解压路径要短、用英文</strong>：解压到类似 <code>D:\Games\HS2</code> 的位置，不要放在 Program Files、桌面或开启云同步的文件夹里，避免路径过长或权限拦截。</li><li><strong>解压工具要支持大文件</strong>：压缩包分卷时要保证每一卷都下载完整，缺一卷就会报错或解压不全。</li><li><strong>检查安全软件隔离区</strong>：解压后先去安全软件的隔离区看一眼，如果有游戏文件被拦截，恢复后再启动。</li><li><strong>已有存档和角色卡先备份</strong>：更换整合版之前，先备份原来的 <code>UserData</code>，不同的包之间不要直接覆盖安装。</li><li><strong>打不开或闪退</strong>：先把插件和模组整体移出目录，测试原版能否正常运行，再分批放回定位问题。</li><li><strong>不要用来路不明的修复工具</strong>：所谓「万能修复包」「一键优化器」容易引入新的问题。</li></ul>
+<p>下载后的安装步骤和目录说明，可以对照 <a href="https://9linegold.com/hs2-xiazai.html?utm_source=github">甜蜜选择2 下载后安装步骤</a>。如果还想查看《甜蜜选择2》的版本说明、下载入口和完整中文资料，可以前往 <a href="https://illusiong.com/?utm_source=github">illusiong.com 资料汇总</a>。先弄清原版与整合版的区别，再按五项核对、留足硬盘空间、按顺序排查解压问题，大多数安装前的坑都能提前避开。</p>
+</body>
+</html>
